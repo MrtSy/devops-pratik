@@ -1,0 +1,12 @@
+===== SISTEM DURUM RAPORU =====
+Tarih     : Thu Nov 26 11:10:44 +03 2026
+Kullanici : mrtsy
+
+--- Disk Kullanimi ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.5G  954G   1% /
+
+--- RAM Kullanimi ---
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       646Mi        14Gi       3.5Mi       252Mi        14Gi
+Swap:          4.0Gi          0B       4.0Gi
